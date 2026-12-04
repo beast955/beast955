@@ -1,37 +1,49 @@
-<div align="center">
+<!-- Profile README for beast955. Artwork lives in this repository. -->
 
-<a href="#selected-projects"><img src="./assets/profile-showcase.gif" width="100%" alt="Aayush’s MacBook portfolio reveal; click to jump to the clickable project links below." /></a>
+[![Signal Lab: Aayush Kathuria. Small experiments with real inputs.](./assets/signal-lab.svg)](https://github.com/beast955/liddy/releases)
 
-<a href="https://github.com/beast955?tab=followers"><img src="https://img.shields.io/github/followers/beast955?style=flat-square&logo=github&label=FOLLOWERS&color=416AA9" alt="GitHub followers" /></a>
-<a href="https://github.com/beast955"><img src="https://komarev.com/ghpvc/?username=beast955&style=flat-square&color=8A3B8A&label=PROFILE+VIEWS" alt="Profile views" /></a>
-<a href="https://github.com/beast955?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-BROWSE-171923?style=flat-square&logo=github&logoColor=CAB8FF" alt="Browse projects" /></a>
+**Hey, I’m Aayush.** I’m studying computer science (AI/ML) in India. My favorite projects start with a “wait, can this actually work?” and end with something you can try.
 
-</div>
+[LinkedIn](https://www.linkedin.com/in/aayush-kathuria-8a4a96325/) · [LeetCode](https://leetcode.com/u/incrediblebeast/) · [All repositories](https://github.com/beast955?tab=repositories)
 
-## About
+---
 
-I’m [Aayush](https://github.com/beast955). I like exploring ideas, learning by building, and making useful things one commit at a time.
+## 01 / Liddy
 
-- **Currently exploring:** [practical tools and learning by shipping](https://github.com/beast955?tab=repositories)
-- **Building:** NovaStore, FDR Shield, and more
-- **Say hi:** [GitHub Discussions](https://github.com/beast955/discussions)
+**What if your laptop lid had buttons, without adding buttons?**
 
-## Selected projects
+[Liddy](https://github.com/beast955/liddy) reads the MacBook’s built-in motion sensor and turns gentle taps on the display into shortcuts such as play/pause or switching desktops. I came up with the idea, refined the interface, and put out a macOS preview.
 
-| Project | About |
-|:--|:--|
-| [🛍️ **NovaStore**](https://github.com/beast955/NovaStore) | A web project in the works. |
-| [🛡️ **FDR Shield**](https://github.com/beast955/FDR-Shield) | A project in progress. |
-| [✦ **More projects**](https://github.com/beast955?tab=repositories) | Browse my other builds and experiments. |
+```text
+a tap on the lid  →  a tiny vibration  →  a calibrated zone  →  a shortcut
+```
 
-<div align="center">
+[**Download the macOS preview ↗**](https://github.com/beast955/liddy/releases) · [Read the source ↗](https://github.com/beast955/liddy)
 
-## Contribution activity
+`Swift` `SwiftUI` `AppKit` `IOKit` · on-device classification
 
-<a href="https://github.com/beast955"><img width="72%" src="https://streak-stats.demolab.com?user=beast955&hide_border=true&background=080B12&ring=B451A4&fire=70D8EA&currStreakLabel=CAB8FF&currStreakNum=E8EAF2&sideLabels=E8EAF2&sideNums=E8EAF2&dates=9299AA" alt="Aayush’s GitHub contribution activity" /></a>
+<details>
+<summary>Pop the hood</summary>
 
-<br />
+The MacBook’s gyroscope picks up a tiny twist when you tap the display. During calibration, you show Liddy what a tap in each zone looks like. It learns those patterns locally and ignores taps it can’t classify confidently. The early prototype used Python, NumPy, and scikit-learn; the native app runs its classifiers in Swift.
 
-[Open an issue](https://github.com/beast955/issues) if you’d like to build something together.
+[Prototype notes](https://github.com/beast955/liddy/blob/main/liddy.md) · [Native app notes](https://github.com/beast955/liddy/blob/main/LiddyApp/README.md)
 
-</div>
+</details>
+
+## 02 / Other builds
+
+- **[FDR Shield](https://github.com/Soul-Ninja/fdr-shield)** · Team FLUX hackathon prototype for reviewing and verifying fixed-deposit documents.
+- **[Coding log](https://github.com/beast955/leetcode)** · My practice solutions as I get better at explaining why the code works.
+
+<details>
+<summary>∴ Signal Lab: secret input</summary>
+
+```text
+> tap upper-right
+  shortcut fired
+> knock on desk
+  nice try.
+```
+
+</details>
