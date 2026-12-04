@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330" role="img" aria-labelledby="title desc">
+  <title id="title">Aayush Kathuria · Midnight Arcade</title>
+  <desc id="desc">An animated synthwave scene with a sinking neon sun, twinkling stars, a passing meteor, purple mountains and a glowing perspective grid.</desc>
+  <defs>
+    <clipPath id="frame"><rect x="1" y="1" width="958" height="328" rx="20"/></clipPath>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#0d0927"/><stop offset=".66" stop-color="#27113f"/><stop offset="1" stop-color="#7d2958"/></linearGradient>
+    <linearGradient id="sunPaint" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffed94"/><stop offset=".48" stop-color="#ffac87"/><stop offset="1" stop-color="#ed468b"/></linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#27102e"/><stop offset="1" stop-color="#0b0921"/></linearGradient>
+    <linearGradient id="tail"><stop stop-color="#bafff4" stop-opacity="0"/><stop offset="1" stop-color="#fff0c8"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#fd8c9a" stop-opacity=".50"/><stop offset="1" stop-color="#fd559c" stop-opacity="0"/></radialGradient>
+    <mask id="bars" maskUnits="userSpaceOnUse" x="600" y="56" width="270" height="222">
+      <rect x="600" y="56" width="270" height="222" fill="white"/>
+      <path d="M600 161h270v3H600z M600 175h270v4H600z M600 190h270v5H600z M600 206h270v7H600z M600 224h270v8H600z M600 243h270v9H600z" fill="black"/>
+    </mask>
+  </defs>
+  <style>
+    .star {fill:#ddd6ff;opacity:.65;animation:twinkle 3.6s ease-in-out infinite}
+    .s1 {animation-delay:-1.1s}.s2 {animation-delay:-2.4s}
+    .meteor {opacity:0;animation:meteor-flight 6.4s linear infinite}
+    .meteor2 {animation-delay:3.2s}
+    .sun {animation:float 6s ease-in-out infinite}
+    .rail {opacity:.38;animation:scan 2.4s ease-in-out infinite}
+    .signal {animation:twinkle 2.8s ease-in-out infinite}
+    @keyframes twinkle {0%,100% {opacity:.30} 50% {opacity:1}}
+    @keyframes meteor-flight {
+      0%,6% {opacity:0;transform:translate(0,0)}
+      9% {opacity:1} 21% {opacity:.92}
+      32%,100% {opacity:0;transform:translate(-315px,126px)}
+    }
+    @keyframes float {0%,100%{transform:translateY(0)}50%{transform:translateY(7px)}}
+    @keyframes scan {0%,100% {opacity:.30} 45% {opacity:.78}}
+    @media (prefers-reduced-motion: reduce) {*{animation:none !important}.meteor{display:none}}
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="330" fill="url(#sky)"/>
+    <circle cx="744" cy="148" r="172" fill="url(#halo)"/>
+    <rect x="36" y="64" width="3" height="3" class="star s0"/>
+    <rect x="88" y="75" width="2" height="2" class="star s1"/>
+    <rect x="161" y="58" width="2" height="2" class="star s2"/>
+    <rect x="218" y="82" width="2" height="2" class="star s0"/>
+    <rect x="285" y="46" width="3" height="3" class="star s1"/>
+    <rect x="331" y="76" width="2" height="2" class="star s2"/>
+    <rect x="393" y="60" width="2" height="2" class="star s0"/>
+    <rect x="455" y="84" width="2" height="2" class="star s1"/>
+    <rect x="519" y="53" width="3" height="3" class="star s2"/>
+    <rect x="557" y="91" width="2" height="2" class="star s0"/>
+    <rect x="620" y="53" width="2" height="2" class="star s1"/>
+    <rect x="658" y="81" width="2" height="2" class="star s2"/>
+    <rect x="709" y="59" width="3" height="3" class="star s0"/>
+    <rect x="762" y="79" width="2" height="2" class="star s1"/>
+    <rect x="807" y="51" width="2" height="2" class="star s2"/>
+    <rect x="854" y="69" width="2" height="2" class="star s0"/>
+    <rect x="912" y="86" width="3" height="3" class="star s1"/>
+    <rect x="930" y="42" width="2" height="2" class="star s2"/>
+    <rect x="584" y="144" width="2" height="2" class="star s0"/>
+    <rect x="893" y="128" width="2" height="2" class="star s1"/>
+    <rect x="465" y="118" width="3" height="3" class="star s2"/>
+    <rect x="115" y="102" width="2" height="2" class="star s0"/>
+    <rect x="332" y="100" width="2" height="2" class="star s1"/>
+    <rect x="532" y="105" width="2" height="2" class="star s2"/>
+    <rect x="934" y="123" width="3" height="3" class="star s0"/>
+    <rect x="879" y="97" width="2" height="2" class="star s1"/>
+    <rect x="627" y="114" width="2" height="2" class="star s2"/>
+    <g class="meteor">
+      <path d="M944 42l-96 38" stroke="url(#tail)" stroke-width="2.4" stroke-linecap="round" transform="rotate(180 896 61)"/>
+      <circle cx="848" cy="80" r="2.5" fill="#fff0c8"/>
+    </g>
+    <g transform="translate(-132 28) scale(.95)">
+      <g class="meteor meteor2">
+        <path d="M944 42l-96 38" stroke="url(#tail)" stroke-width="1.6" stroke-linecap="round" transform="rotate(180 896 61)"/>
+        <circle cx="848" cy="80" r="2" fill="#d5fff6"/>
+      </g>
+    </g>
+    <g class="sun"><circle cx="744" cy="151" r="92" fill="url(#sunPaint)" mask="url(#bars)"/></g>
+    <path d="M460 232l72-52 45 32 62-50 61 57 52-28 29 18 71-58 108 77v12H460z" fill="#351c59" stroke="#9455a0" stroke-width="1.2"/>
+    <path d="M448 238l83-33 45 17 61-28 69 34 51-15 36 11 57-27 110 40v13H448z" fill="#1c133b" stroke="#59316e" stroke-width="1.1"/>
+    <rect y="231" width="960" height="99" fill="url(#floor)"/>
+    <path d="M740 231L-580 392 M740 231L-415 392 M740 231L-250 392 M740 231L-85 392 M740 231L80 392 M740 231L245 392 M740 231L410 392 M740 231L575 392 M740 231L740 392 M740 231L905 392 M740 231L1070 392 M740 231L1235 392 M740 231L1400 392 M740 231L1565 392 M740 231L1730 392 M740 231L1895 392 M740 231L2060 392" stroke="#ed63c2" fill="none" opacity=".26"/>
+    <g stroke="#ed63c2" stroke-width="1" fill="none">
+      <path class="rail" style="animation-delay:0.00s" d="M0 233.00h960"/>
+      <path class="rail" style="animation-delay:0.17s" d="M0 234.39h960"/>
+      <path class="rail" style="animation-delay:0.34s" d="M0 238.56h960"/>
+      <path class="rail" style="animation-delay:0.51s" d="M0 245.51h960"/>
+      <path class="rail" style="animation-delay:0.68s" d="M0 255.24h960"/>
+      <path class="rail" style="animation-delay:0.85s" d="M0 267.75h960"/>
+      <path class="rail" style="animation-delay:1.02s" d="M0 283.04h960"/>
+      <path class="rail" style="animation-delay:1.19s" d="M0 301.11h960"/>
+      <path class="rail" style="animation-delay:1.36s" d="M0 321.96h960"/>
+      <path class="rail" style="animation-delay:1.53s" d="M0 345.59h960"/>
+      <path class="rail" style="animation-delay:1.70s" d="M0 372.00h960"/>
+      <path class="rail" style="animation-delay:1.87s" d="M0 401.19h960"/>
+    </g>
+    <path d="M0 231h960" stroke="#ff96db" stroke-width="1.2" opacity=".65"/>
+    <rect x="29" y="57" width="480" height="203" rx="15" fill="#100d2a" fill-opacity=".94" stroke="#785a99"/>
+    <path d="M29 97h480" stroke="#785a99" stroke-opacity=".65"/>
+    <circle cx="53" cy="77" r="4" fill="#f58bad"/><circle cx="67" cy="77" r="4" fill="#ffc783"/><circle cx="81" cy="77" r="4" fill="#91fbe8"/>
+    <text x="100" y="82" font-family="monospace" font-size="12" font-weight="bold" letter-spacing="1.9" fill="#d9bdf7">MIDNIGHT ARCADE</text>
+    <circle class="signal" cx="470" cy="77" r="3" fill="#91fbe8"/>
+    <text x="53" y="134" font-family="monospace" font-size="13" font-weight="bold" letter-spacing="2" fill="#91fbe8">PLAYER 01 / BEAST955</text>
+    <text x="49" y="190" font-family="system-ui, Helvetica, sans-serif" font-size="48" font-weight="800" fill="#fff3ff">Aayush Kathuria</text>
+    <rect x="54" y="216" width="210" height="25" rx="5" fill="#91fbe8" fill-opacity=".13" stroke="#91fbe8" stroke-opacity=".53"/>
+    <text x="66" y="233" font-family="monospace" font-size="12" font-weight="bold" letter-spacing="1.3" fill="#91fbe8">INSERT CURIOSITY</text>
+    <text x="929" y="303" text-anchor="end" font-family="monospace" font-size="11" letter-spacing="2" fill="#ddc5f4">AFTER HOURS / 001</text>
+  </g>
+  <rect x="1" y="1" width="958" height="328" rx="20" fill="none" stroke="#785a99" stroke-width="2"/>
+</svg>
