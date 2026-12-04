@@ -1,6 +1,6 @@
 <!-- Profile README for beast955. Artwork lives in this repository. -->
 
-[![Signal Lab: Aayush Kathuria. Small experiments with real inputs.](./assets/signal-lab.svg)](https://github.com/beast955/liddy/releases)
+![Midnight Arcade: Aayush Kathuria, player 01, against an animated neon sunset.](./assets/midnight-arcade.svg)
 
 **Hey, I’m Aayush.** I’m studying computer science (AI/ML) in India. My favorite projects start with a “wait, can this actually work?” and end with something you can try.
 
@@ -37,7 +37,7 @@ The MacBook’s gyroscope picks up a tiny twist when you tap the display. During
 - **[Coding log](https://github.com/beast955/leetcode)** · My practice solutions as I get better at explaining why the code works.
 
 <details>
-<summary>∴ Signal Lab: secret input</summary>
+<summary>∴ Secret input</summary>
 
 ```text
 > tap upper-right
