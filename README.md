@@ -1,49 +1,53 @@
-<!-- Profile README for beast955. Artwork lives in this repository. -->
+<!-- Profile README for beast955. The artwork and snake are self-hosted. -->
 
-![Midnight Arcade: Aayush Kathuria, player 01, against an animated neon sunset.](./assets/midnight-arcade.svg)
+![The Build Archive, No. 955. Aayush Kathuria, with an animated iridescent archive stamp.](./assets/build-archive.svg)
 
-**Hey, I’m Aayush.** I’m studying computer science (AI/ML) in India. My favorite projects start with a “wait, can this actually work?” and end with something you can try.
+> **I like turning “wait, could that actually work?” into something you can try.**
 
-[LinkedIn](https://www.linkedin.com/in/aayush-kathuria-8a4a96325/) · [LeetCode](https://leetcode.com/u/incrediblebeast/) · [All repositories](https://github.com/beast955?tab=repositories)
+I’m **Aayush**, a computer science student in Delhi NCR working on small apps and applied ML experiments. This is where I leave the source, demos, and notes.
+
+**[Picked builds ↓](#01-picked-builds)**  ·  **[Contribution snake ↓](#02-contribution-snake)**  ·  **[Field notes ↓](#03-field-notes)**  ·  [LinkedIn ↗](https://www.linkedin.com/in/aayush-kathuria-8a4a96325/)
 
 ---
 
-## 01 / Liddy
+## 01. Picked builds
 
-**What if your laptop lid had buttons, without adding buttons?**
+### ↳ Liddy · turn your MacBook lid into a shortcut panel
 
-[Liddy](https://github.com/beast955/liddy) reads the MacBook’s built-in motion sensor and turns gentle taps on the display into shortcuts such as play/pause or switching desktops. I came up with the idea, refined the interface, and put out a macOS preview.
+Tap the edge of the display to switch desktops, control playback, or open an app. Liddy learns your tap patterns from the built-in motion sensor and runs locally.
 
-```text
-a tap on the lid  →  a tiny vibration  →  a calibrated zone  →  a shortcut
-```
+**[Try the macOS preview ↗](https://github.com/beast955/liddy/releases)**  ·  [Source ↗](https://github.com/beast955/liddy)  ·  [How it works ↗](https://github.com/beast955/liddy/blob/main/LiddyApp/README.md)
 
-[**Download the macOS preview ↗**](https://github.com/beast955/liddy/releases) · [Read the source ↗](https://github.com/beast955/liddy)
+<p><code>Swift</code> <code>SwiftUI</code> <code>AppKit</code> <code>IOKit</code> <code>On-device classification</code></p>
 
-`Swift` `SwiftUI` `AppKit` `IOKit` · on-device classification
+| Also in the archive | What’s inside |
+| :-- | :-- |
+| [**FDR Shield ↗**](https://github.com/Soul-Ninja/fdr-shield) | Team FLUX hackathon prototype for document review and verification. |
+| [**The coding log ↗**](https://github.com/beast955/leetcode) | My algorithm practice solutions. |
+| [**Repository index ↗**](https://github.com/beast955?tab=repositories) | The rest of my builds, forks, and experiments. |
+
+## 02. Contribution snake
+
+![A contribution snake eating squares from beast955’s public GitHub activity.](./assets/contribution-snake.svg)
+
+<sub>Drawn from my [public GitHub contribution calendar](https://github.com/users/beast955/contributions). The snake only eats the pixels.</sub>
+
+## 03. Field notes
+
+- **Building:** macOS utilities and web prototypes.
+- **Learning:** Python, Java, and how to explain an algorithm without reading it off the screen.
+- **Working through:** how to make sensor-driven interactions reliable outside a demo.
 
 <details>
-<summary>Pop the hood</summary>
-
-The MacBook’s gyroscope picks up a tiny twist when you tap the display. During calibration, you show Liddy what a tap in each zone looks like. It learns those patterns locally and ignores taps it can’t classify confidently. The early prototype used Python, NumPy, and scikit-learn; the native app runs its classifiers in Swift.
-
-[Prototype notes](https://github.com/beast955/liddy/blob/main/liddy.md) · [Native app notes](https://github.com/beast955/liddy/blob/main/LiddyApp/README.md)
-
-</details>
-
-## 02 / Other builds
-
-- **[FDR Shield](https://github.com/Soul-Ninja/fdr-shield)** · Team FLUX hackathon prototype for reviewing and verifying fixed-deposit documents.
-- **[Coding log](https://github.com/beast955/leetcode)** · My practice solutions as I get better at explaining why the code works.
-
-<details>
-<summary>∴ Secret input</summary>
+<summary><b>Open the junk drawer</b></summary>
 
 ```text
-> tap upper-right
-  shortcut fired
-> knock on desk
-  nice try.
+$ archive inspect drawer-955
+> 01 good idea
+> 17 better questions
+> an unreasonable amount of calibration data
 ```
+
+[Prototype notes for the curious ↗](https://github.com/beast955/liddy/blob/main/liddy.md)
 
 </details>
