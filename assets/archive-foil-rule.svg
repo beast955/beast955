@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="28" viewBox="0 0 960 28" aria-hidden="true">
+<defs>
+  <linearGradient id="foil" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#a989ff"/><stop offset=".25" stop-color="#e0ffaf"/><stop offset=".52" stop-color="#66e1e8"/><stop offset=".74" stop-color="#f8b6bd"/><stop offset="1" stop-color="#a58bfd"/></linearGradient>
+  <linearGradient id="flash"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".72"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#1e2451" opacity=".18"/></pattern>
+  <clipPath id="tape"><rect x="3" y="3" width="954" height="22" rx="8"/></clipPath>
+</defs>
+<style>
+.beam{transform:translateX(-250px);animation:sweep 7s ease-in-out infinite}
+@keyframes sweep{0%,28%{transform:translateX(-250px)}76%,100%{transform:translateX(1080px)}}
+@media(prefers-reduced-motion:reduce){.beam{animation:none}}
+</style>
+<rect x=".5" y=".5" width="959" height="27" rx="10" fill="#f4efdf" stroke="#b8b1a2"/>
+<g clip-path="url(#tape)">
+  <rect x="3" y="3" width="954" height="22" fill="url(#foil)"/>
+  <rect x="3" y="3" width="954" height="22" fill="url(#dots)"/>
+  <path class="beam" d="M0 0h104l70 28H70z" fill="url(#flash)"/>
+  <path d="M21 14h440m38 0h440" stroke="#202a96" stroke-opacity=".58"/>
+  <path d="M480 5l2.2 6.7 6.8 2.3-6.8 2.3L480 23l-2.2-6.7-6.8-2.3 6.8-2.3z" fill="#202a96"/>
+  <path d="M28 10v8m6-6v4m892-4v4m6-6v8" fill="none" stroke="#202a96"/>
+</g>
+</svg>
