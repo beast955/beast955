@@ -30,15 +30,11 @@ Tap the edge of the display to switch desktops, control playback, or open an app
 
 ## 02. Contribution snake
 
-<img src="./assets/archive-activity-log.svg" width="340" alt="" />
-
 ![A contribution snake eating squares from beast955’s public GitHub activity.](./assets/contribution-snake.svg)
 
 <sub>Drawn from my [public GitHub contribution calendar](https://github.com/users/beast955/contributions). The snake only eats the pixels.</sub>
 
 ## 03. Field notes
-
-<img src="./assets/archive-field-notes.svg" width="340" alt="" />
 
 - **Building:** macOS utilities and web prototypes.
 - **Learning:** Python, Java, and how to explain an algorithm without reading it off the screen.
