@@ -14,13 +14,9 @@ I’m **Aayush**, a computer science student in Delhi NCR working on small apps 
 
 ### ↳ Liddy · turn your MacBook lid into a shortcut panel
 
-[![Open the Liddy macOS preview](./assets/archive-liddy-card.svg)](https://github.com/beast955/liddy/releases)
-
-Tap the edge of the display to switch desktops, control playback, or open an app. Liddy learns your tap patterns from the built-in motion sensor and runs locally.
+[![Liddy: tap your display to switch desktops, control playback, or open an app. It learns taps from the MacBook motion sensor and runs locally. Built with Swift, SwiftUI, AppKit, IOKit, and on-device classification. Open the macOS preview.](./assets/liddy-feature-panel.svg)](https://github.com/beast955/liddy/releases)
 
 **[Try the macOS preview ↗](https://github.com/beast955/liddy/releases)**  ·  [Source ↗](https://github.com/beast955/liddy)  ·  [How it works ↗](https://github.com/beast955/liddy/blob/main/LiddyApp/README.md)
-
-![Liddy tech stack: Swift, SwiftUI, AppKit, IOKit, and on-device classification.](./assets/liddy-stack-inline.svg)
 
 | Also in the archive | What’s inside |
 | :-- | :-- |
