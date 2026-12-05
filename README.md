@@ -12,9 +12,9 @@ I’m **Aayush**, a computer science student in Delhi NCR working on small apps 
 
 ## 01. Picked builds
 
-<img src="./assets/archive-foil-rule.svg" width="960" alt="" />
-
 ### ↳ Liddy · turn your MacBook lid into a shortcut panel
+
+[![Open the Liddy macOS preview](./assets/archive-liddy-card.svg)](https://github.com/beast955/liddy/releases)
 
 Tap the edge of the display to switch desktops, control playback, or open an app. Liddy learns your tap patterns from the built-in motion sensor and runs locally.
 
@@ -30,7 +30,7 @@ Tap the edge of the display to switch desktops, control playback, or open an app
 
 ## 02. Contribution snake
 
-<img src="./assets/archive-foil-rule.svg" width="960" alt="" />
+<img src="./assets/archive-activity-log.svg" width="340" alt="" />
 
 ![A contribution snake eating squares from beast955’s public GitHub activity.](./assets/contribution-snake.svg)
 
@@ -38,7 +38,7 @@ Tap the edge of the display to switch desktops, control playback, or open an app
 
 ## 03. Field notes
 
-<img src="./assets/archive-foil-rule.svg" width="960" alt="" />
+<img src="./assets/archive-field-notes.svg" width="340" alt="" />
 
 - **Building:** macOS utilities and web prototypes.
 - **Learning:** Python, Java, and how to explain an algorithm without reading it off the screen.
