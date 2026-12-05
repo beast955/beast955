@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="40" viewBox="0 0 640 40" role="img" aria-labelledby="stack">
+<title id="stack">Swift, SwiftUI, AppKit, IOKit, and on-device classification</title>
+<defs><linearGradient id="foil" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#a989ff"/><stop offset=".25" stop-color="#e0ffaf"/><stop offset=".52" stop-color="#66e1e8"/><stop offset=".74" stop-color="#f8b6bd"/><stop offset="1" stop-color="#a58bfd"/></linearGradient></defs>
+<rect x=".5" y=".5" width="639" height="39" rx="9" fill="#f4efdf" stroke="#b8b1a2"/>
+<rect x="8" y="10" width="7" height="20" rx="3.5" fill="url(#foil)"/>
+<path d="M96 13v14m101-14v14m97-14v14m80-14v14" stroke="#202a96" stroke-opacity=".34"/>
+<text y="26" fill="#202a96" font-family="monospace" font-size="17" font-weight="700"><tspan x="27">Swift</tspan><tspan x="111">SwiftUI</tspan><tspan x="212">AppKit</tspan><tspan x="309">IOKit</tspan><tspan x="389">On-device classification</tspan></text>
+</svg>
