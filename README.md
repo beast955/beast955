@@ -20,7 +20,7 @@ Tap the edge of the display to switch desktops, control playback, or open an app
 
 **[Try the macOS preview ↗](https://github.com/beast955/liddy/releases)**  ·  [Source ↗](https://github.com/beast955/liddy)  ·  [How it works ↗](https://github.com/beast955/liddy/blob/main/LiddyApp/README.md)
 
-<p><code>Swift</code> <code>SwiftUI</code> <code>AppKit</code> <code>IOKit</code> <code>On-device classification</code></p>
+![Liddy tech stack: Swift, SwiftUI, AppKit, IOKit, and on-device classification.](./assets/archive-liddy-stack.svg)
 
 | Also in the archive | What’s inside |
 | :-- | :-- |

@@ -3,9 +3,11 @@
 <linearGradient id="foil" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#a989ff"/><stop offset=".25" stop-color="#e0ffaf"/><stop offset=".52" stop-color="#66e1e8"/><stop offset=".74" stop-color="#f8b6bd"/><stop offset="1" stop-color="#a58bfd"/></linearGradient>
 <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#1e2451" opacity=".18"/></pattern>
 <linearGradient id="glint"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".72"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="paperWash" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#f4efdf"/><stop offset=".7" stop-color="#efebf8"/><stop offset="1" stop-color="#e5f3f0"/></linearGradient>
 </defs><clipPath id="panel"><rect x="370" y="56" width="561" height="80" rx="8"/></clipPath>
 <style>.glint{transform:translateX(-170px);animation:sweep 8s ease-in-out infinite}@keyframes sweep{0%,32%{transform:translateX(-170px)}75%,100%{transform:translateX(650px)}}@media(prefers-reduced-motion:reduce){.glint{animation:none}}</style>
-<rect x=".5" y=".5" width="959" height="179" rx="12" fill="#f4efdf" stroke="#b8b1a2"/>
+<rect x=".5" y=".5" width="959" height="179" rx="12" fill="url(#paperWash)" stroke="#b8b1a2"/>
+<rect x="1" y="1" width="958" height="178" rx="11" fill="url(#dots)" opacity=".55"/>
 
 <path d="M26 42H934M26 151H934" stroke="#202a96" stroke-opacity=".55"/>
 <text x="28" y="30" fill="#202a96" font-family="monospace" font-size="19" font-weight="700" letter-spacing="1.6">FEATURED SPECIMEN / 001</text>
