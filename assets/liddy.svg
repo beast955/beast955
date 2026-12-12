@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="326" viewBox="0 0 520 326" role="img" aria-labelledby="title">
+<title id="title">Liddy · tap the MacBook display to control music</title>
+<defs>
+ <radialGradient id="paper" cx=".7" cy=".3" r=".85"><stop stop-color="#ffe5ad"/><stop offset="1" stop-color="#ff9c6b"/></radialGradient>
+ <linearGradient id="glass" x2=".8" y2="1"><stop stop-color="#3b3250"/><stop offset="1" stop-color="#100f1d"/></linearGradient>
+ <linearGradient id="metal"><stop stop-color="#615961"/><stop offset=".07" stop-color="#fbefe9"/><stop offset=".4" stop-color="#cabeb7"/><stop offset=".94" stop-color="#eee9ea"/><stop offset="1" stop-color="#655869"/></linearGradient>
+ <pattern id="dots" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".7" fill="#623636" opacity=".17"/></pattern>
+</defs>
+<style>
+ text{fill:#281b24;font-family:Arial,sans-serif}
+ .ring{transform-origin:361px 148px;animation:tap 3.8s ease-out infinite}
+ .echo{animation-delay:.22s}
+ @keyframes tap{0%,60%,100%{transform:scale(.32);opacity:0}10%{opacity:1}46%{transform:scale(1.55);opacity:0}}
+ .wave{transform-origin:center;transform-box:fill-box;animation:beat .9s infinite alternate ease-in-out}
+ .wave:nth-child(2n){animation-delay:-.5s}.wave:nth-child(3n){animation-delay:-1.2s}
+ @keyframes beat{0%{transform:scaleY(.35)}75%{transform:scaleY(1.05)}100%{transform:scaleY(.84)}}
+ @media(prefers-reduced-motion:reduce){.ring,.wave{animation:none}.echo{display:none}}
+</style>
+<rect width="520" height="326" rx="21" fill="url(#paper)"/>
+<rect width="520" height="326" rx="21" fill="url(#dots)"/>
+<text x="29" y="57" font-size="46" font-weight="bold" letter-spacing="-2.5">Liddy</text>
+<text x="487" y="51" text-anchor="end" font-size="20" font-weight="bold">macOS ↗</text>
+<ellipse cx="260" cy="263" rx="168" ry="9" fill="#a647292b"/>
+<rect x="123" y="80" width="274" height="171" rx="13" stroke="url(#metal)" stroke-width="3" fill="#161218"/>
+<rect x="131" y="88" width="258" height="154" rx="7" fill="url(#glass)"/>
+<path d="M237 87v6q0 4 6 4h34q6 0 6-4v-6" fill="#161218"/>
+<g fill="none" stroke="#dbbdff" stroke-opacity=".42" stroke-dasharray="5 6"><path d="M260 98v144M131 165h258"/></g>
+<rect x="265" y="94" width="118" height="66" rx="5" fill="#ff965b" opacity=".24"/>
+<g stroke="#fff3cc" fill="none" stroke-width="2"><circle class="ring" cx="361" cy="148" r="23"/><circle class="ring echo" cx="361" cy="148" r="23"/><circle cx="361" cy="148" r="7" fill="#ff995f"/></g>
+<rect x="183" y="135" width="154" height="60" fill="#fff3dd" rx="13"/>
+<circle cx="214" cy="165" r="20" fill="#2b1e30"/><path d="M209 155v20l15-10Z" fill="#ffad76"/>
+<g stroke="#b84424" stroke-linecap="round" stroke-width="5">
+<path class="wave" d="M247 160v10"/><path class="wave" d="M256 152v26"/><path class="wave" d="M265 146v38"/><path class="wave" d="M274 154v22"/><path class="wave" d="M283 149v32"/><path class="wave" d="M292 153v24"/><path class="wave" d="M301 157v16"/><path class="wave" d="M310 150v30"/><path class="wave" d="M319 159v12"/>
+</g>
+<path fill="url(#metal)" d="M94 247h332q-3 14-22 14H116q-19 0-22-14Z"/><path d="M232 247h56q-2 6-9 6h-38q-7 0-9-6" fill="#6d6771"/>
+<text x="260" y="302" text-anchor="middle" font-size="21" font-weight="600">Tap the screen. Skip a track.</text>
+</svg>
